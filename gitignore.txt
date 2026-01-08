@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petting Dogs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Petting Dogs 🐶</h1>
+    <nav>
+      <a href="#tips">Tips</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tips">
+      <h2>Tips for Petting Dogs</h2>
+      <ul>
+        <li>Approach slowly and calmly.</li>
+        <li>Let the dog sniff your hand first.</li>
+        <li>Pet gently around the shoulders and chest.</li>
+        <li>Avoid the head or tail until the dog is comfortable.</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Dog Gallery</h2>
+      <div class="dog-gallery">
+        <img src="https://placedog.net/300/200?id=1" alt="Dog 1">
+        <img src="https://placedog.net/300/200?id=2" alt="Dog 2">
+        <img src="https://placedog.net/300/200?id=3" alt="Dog 3">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Petting Dogs</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
